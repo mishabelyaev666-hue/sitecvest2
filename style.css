@@ -1,0 +1,209 @@
+body{
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+    url('главная.jpg');
+
+    align-items:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1{
+    font-size:60px;
+    margin-bottom:50px;
+
+    color:#d8d8ff;
+
+    letter-spacing:4px;
+}
+
+a{
+    width:300px;
+
+    text-align:center;
+
+    background:#1f1f2e;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:18px;
+
+    border-radius:50px;
+
+    font-size:24px;
+
+    transition:0.3s;
+
+    border:2px solid #838385;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:25px;
+
+    margin-top:40px;
+}
+a:hover{
+    background:#424242;
+
+    transform:scale(1.05);
+
+    border-color:#444444;
+}
+
+.rules-page{
+
+    background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.9)),
+    url('свиток.jpg');
+
+    background-size:cover;
+
+    background-position:center;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+}
+
+.rules-container{
+
+    width:800px;
+
+    background:rgba(0,0,0,0.6);
+
+    padding:50px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 0 30px rgba(0,0,0,0.6);
+
+}
+.back-button{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:40px;
+}
+
+.game_page{
+    background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.9)),
+    url('наш.png');
+    align-items:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.game_container{
+
+color:#d8d8ff;
+
+}
+
+.game2_page{
+    background:
+    url('развилка.png');
+    align-items:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.derevnya_page{
+    background:
+    url('простите.jpg');
+    align-items:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.les_page{
+    background:
+    url('лес.jpg');
+    align-items:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.les2_page{
+    background:
+    url('ледяная скорбь.png');
+    align-items:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.ushelye_page{
+    background:
+    url('ущелье.JPG');
+    align-items:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.zamok_page{
+    background:
+    url('замок.JPG');
+    align-items:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.komnata_page{
+    background:
+    url('комната.png');
+    align-items:center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+@media (max-width: 768px){
+
+    h1{
+        font-size:40px;
+    }
+
+    h2{
+        font-size:24px;
+    }
+
+    p{
+        font-size:18px;
+    }
+
+    .story{
+        width:90%;
+        padding:25px;
+    }
+
+    a{
+        width:80%;
+        max-width:250px;
+        font-size:18px;
+    }
+
+}
